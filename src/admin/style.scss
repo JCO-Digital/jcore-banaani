@@ -1,0 +1,17 @@
+.jcore-banaani-admin {
+	max-width: 640px;
+
+	.components-card {
+		margin-top: 16px;
+	}
+
+	form {
+		display: grid;
+		gap: 24px;
+	}
+
+	&__actions {
+		display: flex;
+		gap: 8px;
+	}
+}

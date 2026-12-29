@@ -1,0 +1,265 @@
+$border: 1px solid #ddd;
+
+@mixin checkerboard($size) {
+	background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 0 0 / #{$size} #{$size};
+}
+
+.jcore-banaani-editor {
+	position: fixed;
+	inset: 0;
+	z-index: 99999;
+	display: grid;
+	grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) 320px;
+	background: #fff;
+
+	&__header {
+		grid-column: 1 / -1;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 8px;
+		padding: 12px 16px;
+		border-bottom: $border;
+
+		h1 {
+			flex: 1;
+			margin: 0;
+			padding: 0;
+			overflow: hidden;
+			font-size: 16px;
+			font-weight: 600;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+		}
+	}
+
+	&__main {
+		display: flex;
+		flex-direction: column;
+		min-height: 0;
+		background: #f0f0f0;
+
+		> .components-notice {
+			margin: 0;
+		}
+	}
+
+	&__details {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 12px;
+		min-height: 32px;
+	}
+
+	&__history {
+		display: flex;
+		flex-shrink: 0;
+		gap: 8px;
+		margin: 0;
+		padding: 12px 16px;
+		overflow-x: auto;
+		border-top: $border;
+		background: #fff;
+		list-style: none;
+
+		li {
+			margin: 0;
+		}
+
+		button {
+			display: block;
+			width: 88px;
+			padding: 3px;
+			border: 1px solid transparent;
+			border-radius: 2px;
+			background: none;
+			cursor: pointer;
+
+			&[aria-pressed="true"] {
+				border-color: var(--wp-admin-theme-color);
+				box-shadow: 0 0 0 1px var(--wp-admin-theme-color);
+			}
+
+			&:focus-visible {
+				outline: 2px solid var(--wp-admin-theme-color);
+				outline-offset: 2px;
+			}
+		}
+	}
+
+	&__thumb {
+
+		@include checkerboard(12px);
+
+		display: block;
+		height: 60px;
+
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+		}
+	}
+
+	&__label {
+		display: block;
+		margin-top: 4px;
+		overflow: hidden;
+		font-size: 11px;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	&__sidebar {
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+		padding: 16px;
+		overflow-y: auto;
+		border-left: $border;
+	}
+
+	&__generate {
+		justify-content: center;
+	}
+
+	&__filters {
+		display: grid;
+		gap: 8px;
+		padding-top: 16px;
+		border-top: $border;
+
+		legend {
+			float: left;
+			margin-bottom: 4px;
+			font-weight: 600;
+		}
+
+		.components-button {
+			justify-content: center;
+		}
+
+		p {
+			margin: 0;
+			color: #757575;
+			font-size: 12px;
+		}
+	}
+
+	&--done {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 16px;
+		padding: 24px;
+
+		img {
+
+			@include checkerboard(24px);
+
+			max-width: 100%;
+			min-height: 0;
+			max-height: 60vh;
+		}
+	}
+
+	@media (max-width: 782px) {
+		grid-template: auto minmax(50vh, auto) auto / minmax(0, 1fr);
+		overflow-y: auto;
+
+		&__sidebar {
+			border-top: $border;
+			border-left: 0;
+		}
+	}
+}
+
+.jcore-banaani-preview {
+	position: relative;
+	display: flex;
+	flex: 1;
+	align-items: center;
+	justify-content: center;
+	min-height: 0;
+	padding: 24px;
+	container-type: size;
+
+	&__images {
+
+		@include checkerboard(24px);
+
+		position: relative;
+		display: flex;
+
+		img {
+			display: block;
+			max-width: 100%;
+			max-height: calc(100cqh);
+		}
+
+		input[type="range"] {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			margin: 0;
+			opacity: 0;
+			cursor: ew-resize;
+
+			&:focus-visible {
+				outline: 2px solid var(--wp-admin-theme-color);
+				opacity: 0.2;
+			}
+		}
+	}
+
+	.jcore-banaani-preview__before {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+	}
+
+	&__line {
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		width: 2px;
+		background: #fff;
+		box-shadow: 0 0 2px #000;
+	}
+
+	&__empty {
+		color: #757575;
+		font-size: 14px;
+	}
+
+	&__busy {
+		position: absolute;
+		inset: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		background: rgba(255, 255, 255, 0.7);
+	}
+}
+
+.jcore-banaani-modal {
+	display: grid;
+	gap: 16px;
+
+	p {
+		margin: 0;
+	}
+
+	&__actions {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: flex-end;
+		gap: 8px;
+	}
+}

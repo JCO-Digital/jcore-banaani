@@ -1,0 +1,441 @@
+# Copyright (C) 2026 J&Co Digital Oy
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T15:46:00+00:00\n"
+"Project-Id-Version: JCORE Banaani 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jcore-banaani\n"
+"X-Domain: jcore-banaani\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: jcore-banaani.php:3
+#: includes/admin/class-menu.php:55
+#: includes/admin/class-menu.php:56
+#: build/admin.js:1
+msgid "JCORE Banaani"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: jcore-banaani.php:4
+msgid "https://github.com/JCO-Digital/jcore-banaani"
+msgstr ""
+
+#. Description of the plugin
+#: jcore-banaani.php:5
+msgid "Create and edit media library images with Google's Gemini image model."
+msgstr "Luo ja muokkaa mediakirjaston kuvia Googlen Gemini-kuvamallilla."
+
+#. Author of the plugin
+#: jcore-banaani.php:9
+msgid "J&Co Digital Oy"
+msgstr ""
+
+#. Author URI of the plugin
+#: jcore-banaani.php:10
+msgid "https://jco.fi"
+msgstr ""
+
+#: includes/admin/class-editor.php:54
+msgid "Banaani image editor"
+msgstr "Banaani-kuvaeditori"
+
+#: includes/admin/class-editor.php:55
+#: includes/admin/class-editor.php:126
+msgid "Banaani"
+msgstr "Banaani"
+
+#: includes/admin/class-editor.php:170
+msgid "Edit with Banaani"
+msgstr "Muokkaa Banaanilla"
+
+#: includes/class-drafts.php:103
+msgid "This editing session no longer exists."
+msgstr "Tätä muokkausistuntoa ei enää ole."
+
+#: includes/class-drafts.php:129
+#: includes/class-image.php:258
+#: includes/class-library.php:59
+msgid "The image could not be read, or its format is not supported."
+msgstr "Kuvaa ei voitu lukea, tai sen tiedostomuotoa ei tueta."
+
+#: includes/class-drafts.php:168
+msgid "That version of the image no longer exists."
+msgstr "Kyseistä kuvan versiota ei enää ole."
+
+#: includes/class-drafts.php:289
+#: includes/class-library.php:480
+msgid "The image could not be stored. Check that the uploads folder is writable."
+msgstr "Kuvaa ei voitu tallentaa. Tarkista, että uploads-kansioon voi kirjoittaa."
+
+#: includes/class-filters.php:29
+msgid "Remove background"
+msgstr "Poista tausta"
+
+#: includes/class-filters.php:34
+msgid "White background"
+msgstr "Valkoinen tausta"
+
+#: includes/class-filters.php:39
+msgid "Blur background"
+msgstr "Sumenna tausta"
+
+#: includes/class-filters.php:44
+msgid "Enhance"
+msgstr "Paranna laatua"
+
+#: includes/class-filters.php:48
+msgid "Extend to ratio"
+msgstr "Laajenna kuvasuhteeseen"
+
+#: includes/class-gemini.php:60
+msgid "No Gemini API key has been configured."
+msgstr "Gemini-API-avainta ei ole asetettu."
+
+#. translators: %s: technical error message.
+#: includes/class-gemini.php:121
+#, php-format
+msgid "Could not get an answer from Gemini: %s"
+msgstr "Geminiltä ei saatu vastausta: %s"
+
+#. translators: %s: explanation from Gemini.
+#: includes/class-gemini.php:179
+#, php-format
+msgid "Gemini returned no image. It said: %s"
+msgstr "Gemini ei palauttanut kuvaa. Se vastasi: %s"
+
+#: includes/class-gemini.php:185
+msgid "Gemini returned no image. The request may have been blocked by its safety rules; try wording it differently."
+msgstr "Gemini ei palauttanut kuvaa. Sen turvasäännöt ovat ehkä estäneet pyynnön. Kokeile muotoilla se toisin."
+
+#: includes/class-gemini.php:201
+msgid "Gemini did not accept the API key."
+msgstr "Gemini ei hyväksynyt API-avainta."
+
+#: includes/class-gemini.php:202
+msgid "The Gemini quota is used up for now. Try again later."
+msgstr "Geminin kiintiö on toistaiseksi käytetty. Yritä myöhemmin uudelleen."
+
+#: includes/class-gemini.php:203
+msgid "Gemini is having problems right now. Try again in a moment."
+msgstr "Geminillä on juuri nyt ongelmia. Yritä hetken kuluttua uudelleen."
+
+#. translators: %d: HTTP status code.
+#: includes/class-gemini.php:205
+#, php-format
+msgid "Gemini rejected the request (HTTP %d)."
+msgstr "Gemini hylkäsi pyynnön (HTTP %d)."
+
+#: includes/class-library.php:54
+msgid "The image file was not found on this server."
+msgstr "Kuvatiedostoa ei löytynyt tältä palvelimelta."
+
+#: includes/class-library.php:222
+msgid "There is no original to restore."
+msgstr "Palautettavaa alkuperäistä kuvaa ei ole."
+
+#: includes/class-library.php:228
+msgid "The backup of the original is missing from the server."
+msgstr "Alkuperäisen kuvan varmuuskopio puuttuu palvelimelta."
+
+#: includes/class-plugin.php:121
+msgid "Settings"
+msgstr "Asetukset"
+
+#: includes/rest/class-sessions-controller.php:252
+msgid "That filter needs an image to work on."
+msgstr "Suodatin tarvitsee kuvan, jota muokata."
+
+#: includes/rest/class-sessions-controller.php:255
+msgid "Choose an aspect ratio first."
+msgstr "Valitse ensin kuvasuhde."
+
+#: includes/rest/class-sessions-controller.php:262
+msgid "Describe what you want first."
+msgstr "Kuvaile ensin, mitä haluat."
+
+#: includes/rest/class-sessions-controller.php:274
+msgid "Today's image limit for this site has been reached."
+msgstr "Sivuston päivittäinen kuvaraja on täynnä."
+
+#: includes/rest/class-sessions-controller.php:381
+msgid "This is already the image in the media library."
+msgstr "Tämä kuva on jo mediakirjastossa."
+
+#: includes/rest/class-sessions-controller.php:527
+msgid "You are not allowed to edit this image."
+msgstr "Sinulla ei ole oikeutta muokata tätä kuvaa."
+
+#: build/admin.js:1
+msgid "Settings saved."
+msgstr "Asetukset tallennettu."
+
+#: build/admin.js:1
+msgid "The Gemini API key is set on the server with JCORE_BANAANI_API_KEY."
+msgstr "Gemini-API-avain on asetettu palvelimella muuttujassa JCORE_BANAANI_API_KEY."
+
+#: build/admin.js:1
+msgid "Gemini API key"
+msgstr "Gemini-API-avain"
+
+#: build/admin.js:1
+msgid "A key is saved. Enter a new one to replace it."
+msgstr "Avain on tallennettu. Korvaa se antamalla uusi."
+
+#: build/admin.js:1
+msgid "Create a key in Google AI Studio. Image generation needs a paid plan."
+msgstr "Luo avain Google AI Studiossa. Kuvien luonti vaatii maksullisen tilauksen."
+
+#: build/admin.js:1
+msgid "Images per day"
+msgstr "Kuvia päivässä"
+
+#. translators: %d: number of images.
+#: build/admin.js:2
+#, js-format
+msgid "The limit is shared by everyone on this site. Made today: %d."
+msgstr "Raja on yhteinen kaikille sivuston käyttäjille. Tehty tänään: %d."
+
+#: build/admin.js:2
+msgid "Default size"
+msgstr "Oletuskoko"
+
+#: build/admin.js:2
+msgid "Larger images cost more and take longer."
+msgstr "Suuremmat kuvat maksavat enemmän ja vievät enemmän aikaa."
+
+#: build/admin.js:2
+msgid "Save settings"
+msgstr "Tallenna asetukset"
+
+#: build/admin.js:2
+msgid "Remove API key"
+msgstr "Poista API-avain"
+
+#: build/editor.js:1
+msgid "Current version"
+msgstr "Nykyinen versio"
+
+#: build/editor.js:1
+msgid "Previous version"
+msgstr "Edellinen versio"
+
+#: build/editor.js:1
+msgid "Compare before and after"
+msgstr "Vertaa ennen ja jälkeen"
+
+#: build/editor.js:1
+msgid "Describe an image to create it here."
+msgstr "Kuvaile kuva, niin se luodaan tähän."
+
+#: build/editor.js:1
+msgid "Save as new image"
+msgstr "Tallenna uutena kuvana"
+
+#: build/editor.js:1
+msgid "Title"
+msgstr "Otsikko"
+
+#: build/editor.js:1
+msgid "Alternative text"
+msgstr "Vaihtoehtoinen teksti"
+
+#: build/editor.js:1
+msgid "Describes the image to people who cannot see it."
+msgstr "Kuvailee kuvan niille, jotka eivät näe sitä."
+
+#: build/editor.js:1
+#: build/editor.js:2
+#: build/editor.js:3
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: build/editor.js:1
+msgid "Save to media library"
+msgstr "Tallenna mediakirjastoon"
+
+#: build/editor.js:1
+msgid "Replace the original image?"
+msgstr "Korvataanko alkuperäinen kuva?"
+
+#: build/editor.js:1
+msgid "The image changes everywhere it is used. The original is kept, so you can restore it later."
+msgstr "Kuva vaihtuu kaikkialla, missä sitä käytetään. Alkuperäinen säilytetään, joten voit palauttaa sen myöhemmin."
+
+#. translators: %s: file format, such as PNG.
+#: build/editor.js:2
+#, js-format
+msgid "The file format changes to %s, so the image gets a new address. Pages that link directly to the old file keep showing the old picture until you update them."
+msgstr "Tiedostomuodoksi vaihtuu %s, joten kuva saa uuden osoitteen. Sivut, jotka linkittävät suoraan vanhaan tiedostoon, näyttävät vanhan kuvan, kunnes päivität ne."
+
+#: build/editor.js:2
+msgid "The proportions change, so some thumbnails get new addresses. Pages that use those sizes directly keep showing the old picture until you update them."
+msgstr "Kuvasuhde muuttuu, joten osa pienoiskuvista saa uuden osoitteen. Sivut, jotka käyttävät näitä kokoja suoraan, näyttävät vanhan kuvan, kunnes päivität ne."
+
+#: build/editor.js:2
+msgid "This version is smaller than the original and will be scaled up. Generate it at a larger size for a sharper result."
+msgstr "Tämä versio on alkuperäistä pienempi, joten se suurennetaan. Luo se suuremmassa koossa, niin tulos on terävämpi."
+
+#: build/editor.js:2
+#: build/editor.js:3
+msgid "Replace original"
+msgstr "Korvaa alkuperäinen"
+
+#: build/editor.js:2
+msgid "Something went wrong."
+msgstr "Jokin meni vikaan."
+
+#: build/editor.js:2
+msgid "Opening…"
+msgstr "Avataan…"
+
+#: build/editor.js:2
+msgid "Generating, this can take a minute…"
+msgstr "Luodaan kuvaa, tämä voi kestää hetken…"
+
+#: build/editor.js:2
+msgid "Saving…"
+msgstr "Tallennetaan…"
+
+#: build/editor.js:2
+msgid "Restoring…"
+msgstr "Palautetaan…"
+
+#: build/editor.js:2
+msgid "Closing…"
+msgstr "Suljetaan…"
+
+#: build/editor.js:2
+msgid "Saved to the media library"
+msgstr "Tallennettu mediakirjastoon"
+
+#: build/editor.js:2
+msgid "Browsers and caches may show an older version of a replaced image for a while."
+msgstr "Selaimet ja välimuistit voivat näyttää korvatun kuvan vanhaa versiota jonkin aikaa."
+
+#: build/editor.js:2
+msgid "Open in media library"
+msgstr "Avaa mediakirjastossa"
+
+#: build/editor.js:2
+msgid "Keep editing"
+msgstr "Jatka muokkaamista"
+
+#: build/editor.js:2
+msgid "Create a new image"
+msgstr "Luo uusi kuva"
+
+#: build/editor.js:2
+#: build/editor.js:3
+msgid "Restore original"
+msgstr "Palauta alkuperäinen"
+
+#. translators: %s: image title.
+#: build/editor.js:3
+#, js-format
+msgid "Editing %s"
+msgstr "Muokataan: %s"
+
+#: build/editor.js:3
+msgid "New image"
+msgstr "Uusi kuva"
+
+#: build/editor.js:3
+msgid "Close"
+msgstr "Sulje"
+
+#: build/editor.js:3
+msgid "Save as new"
+msgstr "Tallenna uutena"
+
+#: build/editor.js:3
+msgid "A Gemini API key is needed before images can be made."
+msgstr "Kuvien luomiseen tarvitaan Gemini-API-avain."
+
+#: build/editor.js:3
+msgid "Add a key"
+msgstr "Lisää avain"
+
+#: build/editor.js:3
+msgid "Ask an administrator."
+msgstr "Kysy ylläpitäjältä."
+
+#: build/editor.js:3
+msgid "Compare"
+msgstr "Vertaa"
+
+#: build/editor.js:3
+msgid "Original"
+msgstr "Alkuperäinen"
+
+#: build/editor.js:3
+msgid "What should change?"
+msgstr "Mitä muutetaan?"
+
+#: build/editor.js:3
+msgid "Describe the image"
+msgstr "Kuvaile kuva"
+
+#: build/editor.js:3
+msgid "Aspect ratio"
+msgstr "Kuvasuhde"
+
+#: build/editor.js:3
+msgid "Same as the image"
+msgstr "Sama kuin kuvassa"
+
+#: build/editor.js:3
+msgid "Automatic"
+msgstr "Automaattinen"
+
+#: build/editor.js:3
+msgid "Size"
+msgstr "Koko"
+
+#: build/editor.js:3
+msgid "Transparent background"
+msgstr "Läpinäkyvä tausta"
+
+#: build/editor.js:3
+msgid "Apply change"
+msgstr "Tee muutos"
+
+#: build/editor.js:3
+msgid "Create image"
+msgstr "Luo kuva"
+
+#: build/editor.js:3
+msgid "Filters"
+msgstr "Suodattimet"
+
+#: build/editor.js:3
+msgid "Choose an aspect ratio above to extend the image."
+msgstr "Valitse kuvasuhde yltä, niin voit laajentaa kuvaa."
+
+#: build/editor.js:3
+msgid "Discard your edits?"
+msgstr "Hylätäänkö muokkaukset?"
+
+#: build/editor.js:3
+msgid "Restore the original?"
+msgstr "Palautetaanko alkuperäinen?"
+
+#: build/editor.js:3
+msgid "The versions you have not saved will be deleted."
+msgstr "Tallentamattomat versiot poistetaan."
+
+#: build/editor.js:3
+msgid "The image goes back to how it was before it was first replaced. Unsaved versions here are deleted."
+msgstr "Kuva palautetaan sellaiseksi kuin se oli ennen ensimmäistä korvaamista. Tallentamattomat versiot poistetaan."
+
+#: build/editor.js:3
+msgid "Discard and close"
+msgstr "Hylkää ja sulje"

@@ -1,0 +1,441 @@
+# Copyright (C) 2026 J&Co Digital Oy
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Swedish\n"
+"Language: sv_SE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T15:46:00+00:00\n"
+"Project-Id-Version: JCORE Banaani 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jcore-banaani\n"
+"X-Domain: jcore-banaani\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: jcore-banaani.php:3
+#: includes/admin/class-menu.php:55
+#: includes/admin/class-menu.php:56
+#: build/admin.js:1
+msgid "JCORE Banaani"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: jcore-banaani.php:4
+msgid "https://github.com/JCO-Digital/jcore-banaani"
+msgstr ""
+
+#. Description of the plugin
+#: jcore-banaani.php:5
+msgid "Create and edit media library images with Google's Gemini image model."
+msgstr "Skapa och redigera bilder i mediebiblioteket med Googles bildmodell Gemini."
+
+#. Author of the plugin
+#: jcore-banaani.php:9
+msgid "J&Co Digital Oy"
+msgstr ""
+
+#. Author URI of the plugin
+#: jcore-banaani.php:10
+msgid "https://jco.fi"
+msgstr ""
+
+#: includes/admin/class-editor.php:54
+msgid "Banaani image editor"
+msgstr "Bildredigeraren Banaani"
+
+#: includes/admin/class-editor.php:55
+#: includes/admin/class-editor.php:126
+msgid "Banaani"
+msgstr "Banaani"
+
+#: includes/admin/class-editor.php:170
+msgid "Edit with Banaani"
+msgstr "Redigera med Banaani"
+
+#: includes/class-drafts.php:103
+msgid "This editing session no longer exists."
+msgstr "Den här redigeringssessionen finns inte längre."
+
+#: includes/class-drafts.php:129
+#: includes/class-image.php:258
+#: includes/class-library.php:59
+msgid "The image could not be read, or its format is not supported."
+msgstr "Bilden kunde inte läsas, eller så stöds inte formatet."
+
+#: includes/class-drafts.php:168
+msgid "That version of the image no longer exists."
+msgstr "Den versionen av bilden finns inte längre."
+
+#: includes/class-drafts.php:289
+#: includes/class-library.php:480
+msgid "The image could not be stored. Check that the uploads folder is writable."
+msgstr "Bilden kunde inte sparas. Kontrollera att mappen uploads är skrivbar."
+
+#: includes/class-filters.php:29
+msgid "Remove background"
+msgstr "Ta bort bakgrunden"
+
+#: includes/class-filters.php:34
+msgid "White background"
+msgstr "Vit bakgrund"
+
+#: includes/class-filters.php:39
+msgid "Blur background"
+msgstr "Gör bakgrunden oskarp"
+
+#: includes/class-filters.php:44
+msgid "Enhance"
+msgstr "Förbättra"
+
+#: includes/class-filters.php:48
+msgid "Extend to ratio"
+msgstr "Utöka till bildförhållandet"
+
+#: includes/class-gemini.php:60
+msgid "No Gemini API key has been configured."
+msgstr "Ingen API-nyckel för Gemini har angetts."
+
+#. translators: %s: technical error message.
+#: includes/class-gemini.php:121
+#, php-format
+msgid "Could not get an answer from Gemini: %s"
+msgstr "Kunde inte få svar från Gemini: %s"
+
+#. translators: %s: explanation from Gemini.
+#: includes/class-gemini.php:179
+#, php-format
+msgid "Gemini returned no image. It said: %s"
+msgstr "Gemini returnerade ingen bild. Svaret var: %s"
+
+#: includes/class-gemini.php:185
+msgid "Gemini returned no image. The request may have been blocked by its safety rules; try wording it differently."
+msgstr "Gemini returnerade ingen bild. Begäran kan ha stoppats av säkerhetsreglerna. Prova att formulera den annorlunda."
+
+#: includes/class-gemini.php:201
+msgid "Gemini did not accept the API key."
+msgstr "Gemini godkände inte API-nyckeln."
+
+#: includes/class-gemini.php:202
+msgid "The Gemini quota is used up for now. Try again later."
+msgstr "Kvoten för Gemini är slut för tillfället. Försök igen senare."
+
+#: includes/class-gemini.php:203
+msgid "Gemini is having problems right now. Try again in a moment."
+msgstr "Gemini har problem just nu. Försök igen om en stund."
+
+#. translators: %d: HTTP status code.
+#: includes/class-gemini.php:205
+#, php-format
+msgid "Gemini rejected the request (HTTP %d)."
+msgstr "Gemini avvisade begäran (HTTP %d)."
+
+#: includes/class-library.php:54
+msgid "The image file was not found on this server."
+msgstr "Bildfilen hittades inte på den här servern."
+
+#: includes/class-library.php:222
+msgid "There is no original to restore."
+msgstr "Det finns inget original att återställa."
+
+#: includes/class-library.php:228
+msgid "The backup of the original is missing from the server."
+msgstr "Säkerhetskopian av originalet saknas på servern."
+
+#: includes/class-plugin.php:121
+msgid "Settings"
+msgstr "Inställningar"
+
+#: includes/rest/class-sessions-controller.php:252
+msgid "That filter needs an image to work on."
+msgstr "Filtret behöver en bild att arbeta med."
+
+#: includes/rest/class-sessions-controller.php:255
+msgid "Choose an aspect ratio first."
+msgstr "Välj ett bildförhållande först."
+
+#: includes/rest/class-sessions-controller.php:262
+msgid "Describe what you want first."
+msgstr "Beskriv först vad du vill ha."
+
+#: includes/rest/class-sessions-controller.php:274
+msgid "Today's image limit for this site has been reached."
+msgstr "Webbplatsens gräns för antal bilder per dag har nåtts."
+
+#: includes/rest/class-sessions-controller.php:381
+msgid "This is already the image in the media library."
+msgstr "Det här är redan bilden i mediebiblioteket."
+
+#: includes/rest/class-sessions-controller.php:527
+msgid "You are not allowed to edit this image."
+msgstr "Du har inte behörighet att redigera den här bilden."
+
+#: build/admin.js:1
+msgid "Settings saved."
+msgstr "Inställningarna har sparats."
+
+#: build/admin.js:1
+msgid "The Gemini API key is set on the server with JCORE_BANAANI_API_KEY."
+msgstr "API-nyckeln för Gemini är angiven på servern med JCORE_BANAANI_API_KEY."
+
+#: build/admin.js:1
+msgid "Gemini API key"
+msgstr "API-nyckel för Gemini"
+
+#: build/admin.js:1
+msgid "A key is saved. Enter a new one to replace it."
+msgstr "En nyckel är sparad. Ange en ny för att ersätta den."
+
+#: build/admin.js:1
+msgid "Create a key in Google AI Studio. Image generation needs a paid plan."
+msgstr "Skapa en nyckel i Google AI Studio. Bildgenerering kräver ett betalt abonnemang."
+
+#: build/admin.js:1
+msgid "Images per day"
+msgstr "Bilder per dag"
+
+#. translators: %d: number of images.
+#: build/admin.js:2
+#, js-format
+msgid "The limit is shared by everyone on this site. Made today: %d."
+msgstr "Gränsen delas av alla på webbplatsen. Skapade i dag: %d."
+
+#: build/admin.js:2
+msgid "Default size"
+msgstr "Standardstorlek"
+
+#: build/admin.js:2
+msgid "Larger images cost more and take longer."
+msgstr "Större bilder kostar mer och tar längre tid."
+
+#: build/admin.js:2
+msgid "Save settings"
+msgstr "Spara inställningar"
+
+#: build/admin.js:2
+msgid "Remove API key"
+msgstr "Ta bort API-nyckeln"
+
+#: build/editor.js:1
+msgid "Current version"
+msgstr "Aktuell version"
+
+#: build/editor.js:1
+msgid "Previous version"
+msgstr "Föregående version"
+
+#: build/editor.js:1
+msgid "Compare before and after"
+msgstr "Jämför före och efter"
+
+#: build/editor.js:1
+msgid "Describe an image to create it here."
+msgstr "Beskriv en bild så skapas den här."
+
+#: build/editor.js:1
+msgid "Save as new image"
+msgstr "Spara som ny bild"
+
+#: build/editor.js:1
+msgid "Title"
+msgstr "Rubrik"
+
+#: build/editor.js:1
+msgid "Alternative text"
+msgstr "Alternativ text"
+
+#: build/editor.js:1
+msgid "Describes the image to people who cannot see it."
+msgstr "Beskriver bilden för personer som inte kan se den."
+
+#: build/editor.js:1
+#: build/editor.js:2
+#: build/editor.js:3
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: build/editor.js:1
+msgid "Save to media library"
+msgstr "Spara i mediebiblioteket"
+
+#: build/editor.js:1
+msgid "Replace the original image?"
+msgstr "Ersätta originalbilden?"
+
+#: build/editor.js:1
+msgid "The image changes everywhere it is used. The original is kept, so you can restore it later."
+msgstr "Bilden ändras överallt där den används. Originalet sparas, så du kan återställa det senare."
+
+#. translators: %s: file format, such as PNG.
+#: build/editor.js:2
+#, js-format
+msgid "The file format changes to %s, so the image gets a new address. Pages that link directly to the old file keep showing the old picture until you update them."
+msgstr "Filformatet ändras till %s, så bilden får en ny adress. Sidor som länkar direkt till den gamla filen visar den gamla bilden tills du uppdaterar dem."
+
+#: build/editor.js:2
+msgid "The proportions change, so some thumbnails get new addresses. Pages that use those sizes directly keep showing the old picture until you update them."
+msgstr "Proportionerna ändras, så vissa miniatyrer får nya adresser. Sidor som använder de storlekarna direkt visar den gamla bilden tills du uppdaterar dem."
+
+#: build/editor.js:2
+msgid "This version is smaller than the original and will be scaled up. Generate it at a larger size for a sharper result."
+msgstr "Den här versionen är mindre än originalet och kommer att förstoras. Generera den i en större storlek för ett skarpare resultat."
+
+#: build/editor.js:2
+#: build/editor.js:3
+msgid "Replace original"
+msgstr "Ersätt originalet"
+
+#: build/editor.js:2
+msgid "Something went wrong."
+msgstr "Något gick fel."
+
+#: build/editor.js:2
+msgid "Opening…"
+msgstr "Öppnar…"
+
+#: build/editor.js:2
+msgid "Generating, this can take a minute…"
+msgstr "Genererar, det kan ta en minut…"
+
+#: build/editor.js:2
+msgid "Saving…"
+msgstr "Sparar…"
+
+#: build/editor.js:2
+msgid "Restoring…"
+msgstr "Återställer…"
+
+#: build/editor.js:2
+msgid "Closing…"
+msgstr "Stänger…"
+
+#: build/editor.js:2
+msgid "Saved to the media library"
+msgstr "Sparad i mediebiblioteket"
+
+#: build/editor.js:2
+msgid "Browsers and caches may show an older version of a replaced image for a while."
+msgstr "Webbläsare och cacheminnen kan visa en äldre version av en ersatt bild en tid."
+
+#: build/editor.js:2
+msgid "Open in media library"
+msgstr "Öppna i mediebiblioteket"
+
+#: build/editor.js:2
+msgid "Keep editing"
+msgstr "Fortsätt redigera"
+
+#: build/editor.js:2
+msgid "Create a new image"
+msgstr "Skapa en ny bild"
+
+#: build/editor.js:2
+#: build/editor.js:3
+msgid "Restore original"
+msgstr "Återställ originalet"
+
+#. translators: %s: image title.
+#: build/editor.js:3
+#, js-format
+msgid "Editing %s"
+msgstr "Redigerar %s"
+
+#: build/editor.js:3
+msgid "New image"
+msgstr "Ny bild"
+
+#: build/editor.js:3
+msgid "Close"
+msgstr "Stäng"
+
+#: build/editor.js:3
+msgid "Save as new"
+msgstr "Spara som ny"
+
+#: build/editor.js:3
+msgid "A Gemini API key is needed before images can be made."
+msgstr "En API-nyckel för Gemini behövs innan bilder kan skapas."
+
+#: build/editor.js:3
+msgid "Add a key"
+msgstr "Lägg till en nyckel"
+
+#: build/editor.js:3
+msgid "Ask an administrator."
+msgstr "Fråga en administratör."
+
+#: build/editor.js:3
+msgid "Compare"
+msgstr "Jämför"
+
+#: build/editor.js:3
+msgid "Original"
+msgstr "Original"
+
+#: build/editor.js:3
+msgid "What should change?"
+msgstr "Vad ska ändras?"
+
+#: build/editor.js:3
+msgid "Describe the image"
+msgstr "Beskriv bilden"
+
+#: build/editor.js:3
+msgid "Aspect ratio"
+msgstr "Bildförhållande"
+
+#: build/editor.js:3
+msgid "Same as the image"
+msgstr "Samma som bilden"
+
+#: build/editor.js:3
+msgid "Automatic"
+msgstr "Automatiskt"
+
+#: build/editor.js:3
+msgid "Size"
+msgstr "Storlek"
+
+#: build/editor.js:3
+msgid "Transparent background"
+msgstr "Transparent bakgrund"
+
+#: build/editor.js:3
+msgid "Apply change"
+msgstr "Gör ändringen"
+
+#: build/editor.js:3
+msgid "Create image"
+msgstr "Skapa bild"
+
+#: build/editor.js:3
+msgid "Filters"
+msgstr "Filter"
+
+#: build/editor.js:3
+msgid "Choose an aspect ratio above to extend the image."
+msgstr "Välj ett bildförhållande ovan för att utöka bilden."
+
+#: build/editor.js:3
+msgid "Discard your edits?"
+msgstr "Kasta dina ändringar?"
+
+#: build/editor.js:3
+msgid "Restore the original?"
+msgstr "Återställa originalet?"
+
+#: build/editor.js:3
+msgid "The versions you have not saved will be deleted."
+msgstr "De versioner du inte har sparat tas bort."
+
+#: build/editor.js:3
+msgid "The image goes back to how it was before it was first replaced. Unsaved versions here are deleted."
+msgstr "Bilden återgår till hur den var innan den först ersattes. Osparade versioner här tas bort."
+
+#: build/editor.js:3
+msgid "Discard and close"
+msgstr "Kasta och stäng"
