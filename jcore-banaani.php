@@ -3,7 +3,7 @@
  * Plugin Name:       JCORE Banaani
  * Plugin URI:        https://github.com/JCO-Digital/jcore-banaani
  * Description:       Create and edit media library images with Google's Gemini image model.
- * Version:           0.1.0
+ * Version:           0.2.0
  * Requires at least: 6.7
  * Requires PHP:      8.2
  * Author:            J&Co Digital Oy
@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // foonver rewrites this along with the header on every release.
-define( 'JCORE_BANAANI_VERSION', '0.1.0' );
+define( 'JCORE_BANAANI_VERSION', '0.2.0' );
 define( 'JCORE_BANAANI_FILE', __FILE__ );
 define( 'JCORE_BANAANI_PATH', plugin_dir_path( __FILE__ ) );
 define( 'JCORE_BANAANI_URL', plugin_dir_url( __FILE__ ) );
